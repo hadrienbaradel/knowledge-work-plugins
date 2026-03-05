@@ -1,0 +1,8 @@
+{
+  "name": "eos",
+  "version": "1.0.0",
+  "description": "Run the Entrepreneurial Operating System (EOS) inside ClickUp. Track quarterly Rocks, manage Issues with the IDS process, review weekly To-Dos, and monitor your Scorecard — all without leaving ClickUp.",
+  "author": {
+    "name": "Anthropic"
+  }
+}
