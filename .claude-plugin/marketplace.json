@@ -58,6 +58,11 @@
       "name": "bio-research",
       "source": "./bio-research",
       "description": "Connect to preclinical research tools and databases (literature search, genomics analysis, target prioritization) to accelerate early-stage life sciences R&D"
+    },
+    {
+      "name": "eos-clickup",
+      "source": "./eos-clickup",
+      "description": "Run the Entrepreneurial Operating System (EOS) inside ClickUp with AI-powered facilitation. Manage Rocks, Scorecards, L10 Meetings, Issues, V/TO, and Accountability Charts — all through natural language."
     }
   ]
 }
