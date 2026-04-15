@@ -1,0 +1,8 @@
+{
+  "name": "eos-clickup",
+  "version": "1.0.0",
+  "description": "Run the Entrepreneurial Operating System (EOS) inside ClickUp with AI-powered facilitation. Manage Rocks, Scorecards, L10 Meetings, Issues, V/TO, and Accountability Charts — all through natural language.",
+  "author": {
+    "name": "Anthropic"
+  }
+}
